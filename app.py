@@ -6,7 +6,7 @@ import streamlit as st
 
 load_dotenv()
 
-MODEL_ID = "llama-3.1-8b-instant"
+MODEL_ID = "openai/gpt-oss-120b"
 
 st.set_page_config(page_title="AI Quiz Generator", page_icon="📝", layout="centered")
 st.title("📝 AI Quiz Generator")
